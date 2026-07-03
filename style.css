@@ -1,0 +1,19 @@
+/* h1{
+    color:blanchedalmond;
+    background-color: blueviolet;
+}
+
+p{
+   color:blanchedalmond;
+   background-color: blueviolet; 
+} */
+
+.main{
+    color:black;
+    background-color:blueviolet;
+}
+
+#main{
+    color:black;
+    background-color:blueviolet;
+}
