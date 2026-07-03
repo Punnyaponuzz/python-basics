@@ -1,0 +1,18 @@
+.main1{
+    height: 300px;
+    width: ;
+    background-color: pink;
+    position: relative;
+    top: 20px;
+    left: 100 px;
+}
+
+
+.main2{
+    height:100px;
+    width: 200px;
+    background-color:red;
+    position:fixed;
+    top: 0%;
+    left: 20px;
+}
